@@ -24,5 +24,5 @@
 | Project | Focus | Output |
 | :--- | :--- | :--- |
 | **[Main Interactive Portfolio](https://github.com/abdulaziz-auqab/project)** | Unified showcase covering synthetic ETL pipelines, scheduling simulation, governance matrices, and accelerators | [Live Portfolio](https://abdulaziz-auqab.github.io/project/) |
-| **[ADKAR Change Management Platform](https://github.com/abdulaziz-auqab/ADKAR-Change-Management-Platform-NIEPD)** | Multi-region change readiness tracker built on Prosci ADKAR *(Concept Prototype)* | [Live Prototype](https://abdulaziz-auqab.github.io/ADKAR-Change-Management-Platform-NIEPD/) |
+| **[ADKAR Change Management Platform](https://github.com/abdulaziz-auqab/ADKAR-Change-Management-Platform-NIEPD)** | Multi-region change readiness tracker built on Prosci ADKAR *(Interactive Case Study · Synthetic Data)* | [Live App](https://abdulaziz-auqab.github.io/ADKAR-Change-Management-Platform-NIEPD/) |
 | **[Jusoor Forum Seating Studio](https://github.com/abdulaziz-auqab/NIEPD-Seating-System-Jusoor-Forum)** | Browser-only hall photo calibration, chair detection & automated seating assignment tool | [Live Tool](https://abdulaziz-auqab.github.io/NIEPD-Seating-System-Jusoor-Forum/) |
