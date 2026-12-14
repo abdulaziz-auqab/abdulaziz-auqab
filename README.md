@@ -4,14 +4,25 @@
 
 [Main Interactive Portfolio](https://abdulaziz-auqab.github.io/project/) · `abdulaziz.au.alharbi@gmail.com`
 
+> **Portfolio Case Study Disclosure:** All consulting accelerators and portfolio demonstrations below are built on **100% Synthetic / Illustrative KSA Datasets** solely to showcase methodology, decision-modeling, and engineering capabilities. **Zero real organizational, client, or personal data** is published.
+
 ---
 
-### Featured Open-Source Projects & Interactive Accelerators
+### Consulting & Analytics Accelerators (`Synthetic KSA Case Studies`)
+
+| Project | Analytical Scope (Synthetic Data) | Output |
+| :--- | :--- | :--- |
+| **[VRO & Transformation Delivery Accelerator](https://github.com/abdulaziz-auqab/vro-transformation-accelerator)** | Vision 2030 `L0–L5` stage-gate portfolio (`SAR 186.5M`), BFS DAG delay cascade simulator & 16-region ADKAR tracker | [Live App](https://abdulaziz-auqab.github.io/vro-transformation-accelerator/) · [12-Slide PDF](https://abdulaziz-auqab.github.io/vro-transformation-accelerator/docs/VRO_Executive_SteerCo_Deck.pdf) |
+| **[KSA Spend Cube & Cost-Out Diagnostic](https://github.com/abdulaziz-auqab/ksa-spend-cube-cost-out)** | `10,000` synthetic POs (`SAR 498.4M`), Maverick spend diagnostic, Kraljic 2×2 matrix & LCGPA local content simulator | [Live App](https://abdulaziz-auqab.github.io/ksa-spend-cube-cost-out/) · [10-Slide PDF](https://abdulaziz-auqab.github.io/ksa-spend-cube-cost-out/docs/KSA_Spend_Cube_Executive_Deck.pdf) |
+| **[KSA Workforce Planning & Training ROI](https://github.com/abdulaziz-auqab/ksa-workforce-training-roi)** | `5,000` synthetic staff across 10 KSA regions, Nitaqat tracker, retirement gating & conflict-free wave scheduling | [Live App](https://abdulaziz-auqab.github.io/ksa-workforce-training-roi/) · [10-Slide PDF](https://abdulaziz-auqab.github.io/ksa-workforce-training-roi/docs/KSA_Workforce_Training_ROI_Deck.pdf) |
+| **[Saudi Ops, PMO & Data Skills Index (v3.0)](https://github.com/abdulaziz-auqab/saudi-skills-guide)** | Bilingual (`AR/EN`) structured public market snapshot benchmarking Ops, PMO & Data tools and certifications | [Live App](https://abdulaziz-auqab.github.io/saudi-skills-guide/) |
+
+---
+
+### Interactive Portfolio & Operational Tools
 
 | Project | Focus | Output |
 | :--- | :--- | :--- |
-| **[VRO & Transformation Delivery Accelerator](https://github.com/abdulaziz-auqab/vro-transformation-accelerator)** | Vision 2030 `L0–L5` stage-gate portfolio tracking, BFS DAG delay cascade simulator, and 16-region ADKAR readiness | [Live App](https://abdulaziz-auqab.github.io/vro-transformation-accelerator/) · [12-Slide SteerCo PDF](https://abdulaziz-auqab.github.io/vro-transformation-accelerator/docs/VRO_Executive_SteerCo_Deck.pdf) |
-| **[Saudi Ops, PMO & Data Skills Index (v3.0)](https://github.com/abdulaziz-auqab/saudi-skills-guide)** | Bilingual (`AR/EN`) analytical observatory benchmarking tools, methodologies, and certifications in the Saudi market | [Live App](https://abdulaziz-auqab.github.io/saudi-skills-guide/) |
-| **[Main Interactive Portfolio](https://github.com/abdulaziz-auqab/project)** | Unified showcase covering leadership operations concepts, travel routing analytics, feasibility modeling, and accelerators | [Live Portfolio](https://abdulaziz-auqab.github.io/project/) |
-| **[ADKAR Change Management Platform](https://github.com/abdulaziz-auqab/ADKAR-Change-Management-Platform-NIEPD)** | Multi-directorate change readiness tracker built on Prosci ADKAR *(Concept Prototype)* | [Live Prototype](https://abdulaziz-auqab.github.io/ADKAR-Change-Management-Platform-NIEPD/) |
-| **[Jusoor Forum Seating Studio](https://github.com/abdulaziz-auqab/NIEPD-Seating-System-Jusoor-Forum)** | Browser-based hall photo calibration, chair detection, and automated seating assignment tool | [Live Tool](https://abdulaziz-auqab.github.io/NIEPD-Seating-System-Jusoor-Forum/) |
+| **[Main Interactive Portfolio](https://github.com/abdulaziz-auqab/project)** | Unified showcase covering synthetic ETL pipelines, scheduling simulation, governance matrices, and accelerators | [Live Portfolio](https://abdulaziz-auqab.github.io/project/) |
+| **[ADKAR Change Management Platform](https://github.com/abdulaziz-auqab/ADKAR-Change-Management-Platform-NIEPD)** | Multi-region change readiness tracker built on Prosci ADKAR *(Concept Prototype)* | [Live Prototype](https://abdulaziz-auqab.github.io/ADKAR-Change-Management-Platform-NIEPD/) |
+| **[Jusoor Forum Seating Studio](https://github.com/abdulaziz-auqab/NIEPD-Seating-System-Jusoor-Forum)** | Browser-only hall photo calibration, chair detection & automated seating assignment tool | [Live Tool](https://abdulaziz-auqab.github.io/NIEPD-Seating-System-Jusoor-Forum/) |
